@@ -1,1 +1,6 @@
 Hello World!
+## Collaboration Log
+
+- **Pairing Partner:** Amruta (amruta)
+- **What We Built:** We collaboratively added a greet() function to hello.c.
+- **What I Learned:** I learned how Live Share allows real-time collaboration and how GitLens tracks code changes.
